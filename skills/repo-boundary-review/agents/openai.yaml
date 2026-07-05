@@ -1,0 +1,4 @@
+interface:
+  display_name: "Repo Boundary Review"
+  short_description: "Clarify multi-repo ownership"
+  default_prompt: "Use $repo-boundary-review to decide where this functionality belongs."

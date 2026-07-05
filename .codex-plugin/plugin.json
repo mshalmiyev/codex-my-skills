@@ -1,7 +1,7 @@
 {
   "name": "my-skills",
-  "version": "0.1.0+codex.20260705072649",
-  "description": "Personal Codex skills for custom repository and workspace workflows.",
+  "version": "0.1.0+codex.20260705075715",
+  "description": "Personal Codex skills for repository planning, documentation, review, contracts, modeling, fixtures, and handoffs.",
   "author": {
     "name": "Michael Signore",
     "url": "https://github.com/mshalmiyev"
@@ -18,7 +18,7 @@
   "interface": {
     "displayName": "My Skills",
     "shortDescription": "Personal custom skills for Codex.",
-    "longDescription": "A local personal plugin that packages custom Codex skills separately from bundled and system-provided skills.",
+    "longDescription": "A local personal plugin that packages custom Codex skills for repository documentation, drift audits, code reviews, strategy reviews, data contracts, modeling methodology, fixtures, handoffs, and multi-repo boundaries.",
     "developerName": "Michael Signore",
     "category": "Productivity",
     "capabilities": [],

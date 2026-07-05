@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plan Next Build Slice"
+  short_description: "Choose the next focused repo task"
+  default_prompt: "Use $plan-next-build-slice to choose the next focused build slice for this repo."

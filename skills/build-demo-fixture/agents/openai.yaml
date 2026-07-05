@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build Demo Fixture"
+  short_description: "Create realistic demo fixtures"
+  default_prompt: "Use $build-demo-fixture to create realistic sample data and smoke fixtures."

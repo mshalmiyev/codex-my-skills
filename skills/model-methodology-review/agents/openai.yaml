@@ -1,0 +1,4 @@
+interface:
+  display_name: "Model Methodology Review"
+  short_description: "Review modeling methodology and controls"
+  default_prompt: "Use $model-methodology-review to review the model methodology and validation approach."

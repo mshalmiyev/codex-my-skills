@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Data Contract"
+  short_description: "Design governed data contracts"
+  default_prompt: "Use $design-data-contract to design or revise this repo data contract."

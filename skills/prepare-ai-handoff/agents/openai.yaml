@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prepare AI Handoff"
+  short_description: "Create a continuation handoff"
+  default_prompt: "Use $prepare-ai-handoff to prepare this repo for the next Codex session."
