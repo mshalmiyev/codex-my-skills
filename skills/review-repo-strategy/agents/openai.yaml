@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review Repo Strategy"
+  short_description: "Step back and assess better approaches"
+  default_prompt: "Use $review-repo-strategy to review whether this repo is solving the problem the best way."

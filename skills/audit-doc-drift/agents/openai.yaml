@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit Doc Drift"
+  short_description: "Review code and docs for drift"
+  default_prompt: "Use $audit-doc-drift to deeply review this repo for code/documentation drift."

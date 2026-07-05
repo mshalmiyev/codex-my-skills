@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create Repo Docs"
+  short_description: "Create numbered repo documentation folders"
+  default_prompt: "Use $create-repo-docs to create a numbered documentation folder for this repo."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review Code Errors"
+  short_description: "Find bugs and code correctness risks"
+  default_prompt: "Use $review-code-errors to perform a full code error review of this repo."
